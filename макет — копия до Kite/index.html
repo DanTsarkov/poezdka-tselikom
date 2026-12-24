@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поездка целиком. Макет</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="vh" aria-hidden="true">
+  <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="5.6" cy="11.4" rx="2" ry="2.6" transform="rotate(-22 5.6 11.4)"/><ellipse cx="9.5" cy="6.6" rx="2" ry="2.8"/><ellipse cx="14.5" cy="6.6" rx="2" ry="2.8"/><ellipse cx="18.4" cy="11.4" rx="2" ry="2.6" transform="rotate(22 18.4 11.4)"/><path d="M12 11.4c-2.7 0-5.2 3-5.2 5.4 0 1.7 1.2 2.7 2.7 2.7 1 0 1.7-.5 2.5-.5s1.5.5 2.5.5c1.5 0 2.7-1 2.7-2.7 0-2.4-2.5-5.4-5.2-5.4z"/></g></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.6 4.4 12 6.8l2.4-2.4M9.6 19.6 12 17.2l2.4 2.4M4 11l3.3-.9-.9-3.3M20 13l-3.3.9.9 3.3M20 11l-3.3-.9.9-3.3M4 13l3.3.9-.9 3.3"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3.5 9.5a12.5 12.5 0 0 1 17 0M6.7 13a8 8 0 0 1 10.6 0M9.8 16.3a3.5 3.5 0 0 1 4.4 0"/><circle cx="12" cy="19.3" r="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="i-wc" viewBox="0 0 24 24"><path d="M2.5 7.5 5 16.5l2.5-8 2.5 8 2.5-9M21.5 9.3a3.6 3.6 0 0 0-2.7-1.5c-2.2 0-3.6 1.9-3.6 4.2s1.4 4.2 3.6 4.2a3.6 3.6 0 0 0 2.7-1.5"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 19V6M3 15.5h18V19M21 15.5V13a3 3 0 0 0-3-3h-7v5.5"/><circle cx="7" cy="11.7" r="1.8"/></symbol>
+  <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v18M4 3v4.5a3 3 0 0 0 6 0V3M17 21v-7M17 14h-2.5V8c0-3 1-5 2.5-5z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2.5"/><path d="M9 8V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V8M9.5 12v4M14.5 12v4"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.5"/><path d="m9.5 11.2 1.8 1.8 3.3-3.6M11 18h2"/></symbol>
+  <symbol id="i-refund" viewBox="0 0 24 24"><path d="M4.5 4.5V9H9M4.9 9A7.8 7.8 0 1 1 4.3 13.5"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Разделы">
+      <a href="#" class="logo"><img src="assets/logo-white.png" alt="Туту" width="104"></a>
+      <ul>
+        <li><a href="#" class="on">Поездка целиком</a></li>
+        <li><a href="#">Авиа</a></li>
+        <li><a href="#">Поезда</a></li>
+        <li><a href="#">Автобусы</a></li>
+        <li><a href="#">Электрички</a></li>
+        <li><a href="#">Отели</a></li>
+      </ul>
+      <a href="#" class="login">Войти</a>
+    </nav>
+
+    <div class="hero-head">
+      <div>
+        <h1>Вся поездка <span class="tag">одной суммой</span></h1>
+        <p>Посчитаем дорогу, отель и траты на месте. Покажем, где сэкономить, а где добавить комфорта.</p>
+      </div>
+      <img src="assets/train-3d.png" alt="" class="hero-img">
+    </div>
+
+    <form class="search" onsubmit="return false">
+      <div class="fields">
+        <label class="f"><span>Откуда</span><input value="Москва"></label>
+        <label class="f"><span>Куда</span><input value="Казань"></label>
+        <label class="f"><span>Когда, по желанию</span><input value="14–18 января"></label>
+        <label class="f"><span>Кто едет</span><input value="2 взрослых"></label>
+        <label class="f"><span>Бюджет, по желанию</span><input placeholder="Любой"></label>
+      </div>
+      <div class="search-row">
+        <label class="f comment"><span>Комментарий</span><textarea rows="1" placeholder="Укажите, если едете с собакой или не хотите ночных пересадок"></textarea></label>
+        <button class="btn btn-main">Собрать поездку</button>
+      </div>
+      <div class="chips" role="group" aria-label="На чём ехать">
+        <b>На чём ехать</b>
+        <span class="chip on"><img src="assets/icons/train.png" alt="">Поезд</span>
+        <span class="chip on"><img src="assets/icons/plane.png" alt="">Самолёт</span>
+        <span class="chip on"><img src="assets/icons/bus.png" alt="">Автобус</span>
+        <span class="chip on"><img src="assets/icons/etrain.png" alt="">Электричка</span>
+        <span class="chip on"><img src="assets/icons/route.png" alt="">С пересадками</span>
+      </div>
+      <div class="scope">
+        <p class="scope-t"><b id="scope-t">Что считаем</b><small>Лишнее оторвите</small></p>
+        <div class="ticket" id="ticket" role="group" aria-labelledby="scope-t"></div>
+        <p class="scope-sum"><span>Итого</span><b data-sum></b></p>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main class="wrap page">
+  <h2 class="vh">Поездка Москва — Казань, 14–18 января</h2>
+
+  <div class="rail"><aside class="total" aria-label="Стоимость поездки">
+    <p class="t-label" id="t-label"></p>
+    <p class="t-sum" data-sum aria-live="polite"></p>
+    <p class="t-sub"><span id="half"></span> на человека</p>
+    <div class="range">
+      <span>Скорее всего, выйдет</span>
+      <button type="button" class="pill" aria-describedby="range-pop"><span id="range"></span><i aria-hidden="true">?</i></button>
+      <div class="pop" id="range-pop" role="tooltip">
+        <b>Откуда такой разброс</b>
+        <table id="range-table"></table>
+      </div>
+    </div>
+
+    <div class="stack" id="stack" aria-hidden="true"></div>
+
+    <dl>
+      <div class="grp">Цены продавцов <small>обновлены в 15:40</small></div>
+      <div><dt><i class="dot s1"></i>Билеты туда и обратно</dt><dd id="c-tickets"></dd></div>
+      <div><dt><i class="dot s2"></i>Отель, 2 ночи</dt><dd id="c-hotel"></dd></div>
+      <div class="grp">Наша оценка</div>
+      <div><dt><i class="dot s3"></i>Еда</dt><dd id="c-food"></dd></div>
+      <div><dt><i class="dot s3"></i>Транспорт по городу</dt><dd id="c-city"></dd></div>
+      <div><dt><i class="dot s3"></i>Досуг</dt><dd id="c-fun"></dd></div>
+    </dl>
+
+    <button type="button" class="btn btn-main wide">Купить билеты и отель</button>
+    <p class="t-note" id="steps"></p>
+    <div class="t-actions">
+      <button type="button" class="btn btn-main sm">Поделиться</button>
+      <button type="button" class="btn btn-main sm">Сохранить</button>
+      <button type="button" class="btn btn-main sm">Следить за ценой</button>
+    </div>
+  </aside></div>
+
+  <div class="content">
+    <section class="card" tabindex="-1">
+      <div class="card-h"><h3>Дорога туда</h3><p>Москва → Казань, цены на двоих</p></div>
+      <div id="road-there"></div>
+    </section>
+
+    <section class="card" tabindex="-1">
+      <div class="card-h"><h3>Дорога обратно</h3><p>Казань → Москва, цены на двоих</p></div>
+      <div id="road-back"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><h3>Отель</h3><p>15–17 января, 2 ночи</p></div>
+      <div id="hotel"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><h3>На месте</h3><p id="per-day"></p></div>
+      <div id="place"></div>
+      <p class="out" id="out"></p>
+    </section>
+
+    <section class="card notes">
+      <div class="card-h"><h3>Что учесть</h3></div>
+      <ul id="notes"></ul>
+    </section>
+  </div>
+
+  <section class="tiers">
+    <h2>Дешевле или комфортнее</h2>
+    <div class="t-grid" id="tiers"></div>
+  </section>
+
+  <section class="budget">
+    <div>
+      <h2>Есть свой бюджет?</h2>
+      <p>Назовите сумму, и мы подберём поездку под неё.</p>
+      <form onsubmit="return false"><label><span class="vh">Бюджет на двоих</span><input placeholder="Например, 25 000 ₽ на двоих"></label><button class="btn btn-main">Подобрать</button></form>
+    </div>
+    <img src="assets/suitcase-3d.png" alt="">
+  </section>
+</main>
+
+<footer class="wrap foot">Дизайн-макет для хакатона. Цены, рейсы и отели вымышлены. Суммы считаются от выбранных опций, поиск и покупка не работают.</footer>
+
+<div class="bar-sum" id="bar"><p><b data-sum></b> <span>на двоих</span></p><button type="button" class="btn btn-main">Купить билеты и отель</button></div>
+<div class="tip-svc" id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

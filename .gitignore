@@ -1,0 +1,17 @@
+# Секреты: ключ Gemini лежит в .vars
+.vars
+.env*
+
+# Корпоративные материалы Туту (брендбук, шаблон презентаций), в открытый доступ не выкладываем
+/test/
+
+# Сборка и кэш
+node_modules/
+.next/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# Локальное
+.DS_Store
+.claude/settings.local.json

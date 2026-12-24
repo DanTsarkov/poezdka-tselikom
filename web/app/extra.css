@@ -1,0 +1,87 @@
+/* Чего не было в макете: загрузка, ошибки, календарь, состав, окно покупки */
+button:disabled{cursor:default;opacity:.55}
+.fields .btn:disabled{opacity:1;background:var(--brand-hover)}
+.skel{padding:4px 0 8px}
+.skel p,.srcs,.out0{color:var(--muted)}
+.sum-load{display:inline-block;width:5em;height:.8em;vertical-align:-.06em}
+.skel i{display:block;height:14px;margin-top:10px}
+.stack .sum-load{width:100%;height:100%}
+.skel i,.sum-load{border-radius:var(--r-s);background:linear-gradient(90deg,var(--control) 25%,var(--control-hover) 50%,var(--control) 75%) 0/200% 100%;animation:sk 1.4s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.skel i,.sum-load{animation:none}}
+.trouble{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--gray);border-radius:var(--r-l);padding:12px 16px}
+.srcs{font-size:13px;line-height:18px;margin-top:12px}
+.hotel+.srcs{margin:-8px 0 16px 16px}
+.w-more .ext{margin-right:20px}
+.w-more>.grps:not(:empty){margin-bottom:4px}
+.legs .lnk{text-align:right;align-self:start}
+.swap-o{margin-top:8px}
+.via{display:flex;gap:8px}
+.via input{height:40px;border:1px solid transparent;border-radius:var(--r-m);padding:0 12px;background:var(--control);width:200px;max-width:100%}
+.via input:focus{outline:0;border-color:var(--text)}
+.cafes-t{margin-top:16px}
+.cafes{list-style:none;padding:0;display:grid;gap:8px}
+.cafes li{display:flex;justify-content:space-between;gap:12px;background:var(--gray);border-radius:var(--r-l);padding:10px 14px}
+.cafes span{font-weight:600}
+.cafes small{display:block}
+.cafes b{white-space:nowrap}
+.trend{display:inline-block;margin-top:8px;background:var(--plus-bg);border-radius:var(--r-m);padding:4px 10px 6px;font-size:13px;line-height:18px}
+.budget .budget-msg{margin:12px 0 0;min-height:20px;font-weight:600}
+.empty{grid-column:1/-1;background:#fff;border-radius:var(--r-card);padding:32px}
+.empty h2{font-size:24px;line-height:28px}
+.empty p{margin:8px 0 16px;color:var(--muted);max-width:640px}
+.warn+.ext{margin-top:0}
+
+/* Поля с окошком */
+.pf{padding:0}
+.pf-b{display:block;width:100%;min-height:56px;border:0;background:none;padding:8px 16px;text-align:left;border-radius:inherit}
+.pf-b b{display:block;font-size:17px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pf-b .hint{font-weight:400;color:var(--muted)}
+.pf-b:focus-visible{outline:0}
+.pf-pop{position:absolute;z-index:15;top:calc(100% + 8px);left:0;min-width:300px;background:#fff;border-radius:var(--r-xl);padding:16px;box-shadow:var(--shadow-700);cursor:default}
+.wide-pop{width:600px;left:50%;transform:translateX(-50%)}
+.pf-pop :focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.step{display:grid;grid-template-columns:1fr 40px 28px 40px;align-items:center;padding:6px 0;text-align:center}
+.step p{text-align:left;font-weight:600}
+.step small{display:block}
+.step button,.cal-nav button{width:40px;height:40px;border:0;border-radius:var(--r-m);background:var(--control);font-size:20px;line-height:20px}
+.step button:hover:enabled,.cal-nav button:hover:enabled{background:var(--control-hover)}
+.age{display:flex;justify-content:space-between;align-items:center;padding:6px 0}
+.age select{height:36px;border:0;border-radius:var(--r-m);background:var(--control);padding:0 8px;font:inherit}
+.cal-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;text-align:center}
+.cals{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:12px}
+.cal>b{display:block;text-align:center;margin-bottom:8px}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);row-gap:2px;text-align:center}
+.cal-g button{height:36px;border:0;background:none;border-radius:var(--r-m);padding:0}
+.cal-g button:hover:enabled{background:var(--control-hover)}
+.cal-g .mid{background:var(--brand-bg);border-radius:0}
+.cal-g .edge,.cal-g .edge:hover:enabled{background:var(--brand);color:#fff;font-weight:600}
+
+/* Покупка */
+.buy{border:0;border-radius:var(--r-card);padding:0;margin:auto;width:min(620px,100% - 32px);color:var(--text)}
+.buy::backdrop{background:#181C2D99}
+.buy-in{padding:24px}
+.buy-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.buy-h button{width:40px;height:40px;border:0;border-radius:var(--r-m);background:var(--control);font-size:22px;line-height:20px}
+.buy ol{list-style:none;padding:0;margin:16px 0 0}
+.buy li{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line-soft)}
+.buy li small{display:block}
+.buy li strong{white-space:nowrap}
+.buy-sum{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;font-size:17px}
+
+@media (max-width:1100px){.fields>.pf:nth-child(4){border-radius:0 var(--r-l) 0 0}}
+@media (max-width:640px){
+  .wide-pop,.pf-pop{position:absolute;left:0;right:0;width:auto;min-width:0;transform:none}
+  .cals{grid-template-columns:1fr}
+  .cals .cal+.cal{display:none}
+  .legs .lnk{grid-column:2;text-align:left;padding-left:18px;justify-self:start}
+  .buy-in{padding:20px 16px}
+  .buy li{grid-template-columns:minmax(0,1fr) auto}
+  .buy li .r-ico{display:none}
+  .buy li .btn{grid-column:1/-1}
+}
+.card .heads-up{background:var(--gray);margin-bottom:12px}
+.heads-up{grid-column:1/-1;background:var(--plus-bg);border-radius:var(--r-l);padding:12px 16px;font-size:15px;line-height:20px}
+.fields .btn-soft.sm{min-height:40px;border-radius:var(--r-m);padding-inline:16px}
+.empty .btn+.btn{margin-left:8px}
+.btn{gap:6px}
